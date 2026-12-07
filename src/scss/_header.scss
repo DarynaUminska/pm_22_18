@@ -1,0 +1,61 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Фото (ліва колонка). Жовта смуга вже є на самому фото
+.photo-box {
+  height: $photo-min-height;
+  padding-left: $col-padding;
+  background-color: $light-bg;
+  overflow: hidden;
+
+  img {
+    object-position: left top;
+  }
+}
+
+// Білий блок з іменем (права колонка)
+.resume-top {
+  height: $photo-min-height;
+  padding: 77px $main-padding 0;
+}
+
+.resume-name {
+  font-family: $font-heading;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.05em;
+  color: $text-dark;
+  margin-bottom: 1px;
+
+  span {
+    font-weight: 400;
+  }
+}
+
+.badge-accent {
+  @include badge-sharp();
+  font-family: $font-accent;
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.section-title {
+  @include section-title();
+}
+
+.profile-title {
+  margin-top: 54px;
+}
+
+.section-divider {
+  @include section-line();
+}
+
+.profile-text {
+  max-width: 420px;
+  font-family: $font-accent;
+  font-size: 14.5px;
+  line-height: 23.5px;
+  color: $text-muted-custom;
+}

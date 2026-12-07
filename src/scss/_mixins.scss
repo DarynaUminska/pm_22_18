@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+@mixin section-line($width: $divider-width, $color: $accent-color, $height: 3px) {
+  display: block;
+  width: $width;
+  height: $height;
+  background-color: $color;
+  margin: 22px 0 23px;
+}
+
+@mixin badge-sharp($bg: $accent-color, $color: $text-dark) {
+  background-color: $bg;
+  color: $color;
+  border-radius: 3px;
+}
+
+@mixin section-title($color: inherit) {
+  font-family: $font-heading;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $color;
+  margin-bottom: 0;
+}

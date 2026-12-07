@@ -1,0 +1,115 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.bg-dark-custom {
+  background-color: $dark-bg;
+  color: $light-bg;
+}
+
+.bg-sidebar {
+  background-color: $sidebar-bg;
+  color: $light-bg;
+}
+
+.resume-sidebar {
+  padding: $section-top 30px 0 $col-padding;
+}
+
+// Освіта
+.edu-list {
+  li + li {
+    margin-top: 25px;
+  }
+}
+
+.edu-major {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 25px;
+  text-transform: uppercase;
+}
+
+.edu-info {
+  font-size: 14.5px;
+  line-height: 22px;
+}
+
+// Навички
+.skill-list {
+  margin-top: -10px;
+
+  li {
+    height: 41px;
+
+    span {
+      width: 128px;
+      font-size: 17.5px;
+      font-weight: 600;
+    }
+  }
+}
+
+.skill-progress {
+  width: 116px;
+  height: 3px;
+  background-color: $muted-color;
+  border-radius: 0;
+  overflow: visible;
+
+  .progress-bar {
+    position: relative;
+    background-color: $accent-color;
+    border-radius: 0;
+    overflow: visible;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: -4px;
+      top: 50%;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: $accent-color;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+// Контакти
+.contact-strip {
+  width: $stripe-width;
+  min-width: $stripe-width;
+  background-color: $accent-color;
+  color: $sidebar-bg;
+  display: flex;
+  flex-direction: column;
+  padding: 17px 0 20px;
+  font-size: 17px;
+
+  i {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.contact-list {
+  padding: 17px 0 20px;
+
+  > div {
+    height: 54px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 14.5px;
+    line-height: 20px;
+  }
+}
+
+.contact-label {
+  color: $light-bg;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+}

@@ -1,56 +1,39 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мій проєкт</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      height: 100vh;
-      background-color: #c8ff00; /* Ваш салатовий колір */
-      font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .wrapper {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .wrapper h1 {
-      font-size: 5rem;       /* Великий чіткий текст */
-      font-weight: 900;
-      color: #111111;
-      line-height: 1;
-      text-align: center;
-    }
-
-    .wrapper img {
-      width: 150px;          
-      height: auto;
-      margin-top: 15px;     
-      display: block;
-      mix-blend-mode: multiply; 
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume — Mathew Smith</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
-<body>
+<body class="bg-secondary bg-opacity-10">
 
-  <main class="wrapper">
-    <h1>привіт</h1>
-    <img src="img/image.png" alt="Банан">
-  </main>
+    <main class="container my-5">
+        <div class="resume-wrapper mx-auto shadow">
+            <div class="row g-0">
 
-  <script src="js/main.min.js"></script>
+                <!-- Ліва колонка -->
+                <div class="col-md-5 d-flex flex-column">
+                    @@include('components/header.html')
+                    @@include('components/sidebar.html')
+                </div>
+
+                <!-- Права колонка -->
+                <div class="col-md-7 d-flex flex-column">
+                    @@include('components/about.html')
+                    @@include('components/main-content.html')
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
