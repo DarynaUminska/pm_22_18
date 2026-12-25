@@ -1,49 +1,59 @@
 <aside class="resume-sidebar bg-sidebar text-white flex-grow-1 d-flex flex-column justify-content-between">
   <div>
     <section class="resume-section">
-      <h2 class="section-title">Education</h2>
+      <h2 class="section-title d-flex align-items-center justify-content-between">
+        Education
+        <i class="bi bi-chevron-down" data-toggle-arrow data-target="#eduContent"></i>
+      </h2>
       <div class="section-divider"></div>
-      <ul class="edu-list list-unstyled mb-0">
-        <li>
-          <div class="edu-major">Enter Your Major</div>
-          <div class="edu-info text-soft">Name Of Your University</div>
-          <div class="edu-info text-soft">2005-2009</div>
-        </li>
-        <li>
-          <div class="edu-major">Enter Your Major</div>
-          <div class="edu-info text-soft">Name Of Your University</div>
-          <div class="edu-info text-soft">2009-2011</div>
-        </li>
-      </ul>
+      <div id="eduContent">
+        <ul class="edu-list list-unstyled mb-0">
+          <li>
+            <div class="edu-major">Enter Your Major</div>
+            <div class="edu-info text-soft">Name Of Your University</div>
+            <div class="edu-info text-soft">2005-2009</div>
+          </li>
+          <li>
+            <div class="edu-major">Enter Your Major</div>
+            <div class="edu-info text-soft">Name Of Your University</div>
+            <div class="edu-info text-soft">2009-2011</div>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section class="resume-section">
-      <h2 class="section-title">Expertise</h2>
+      <h2 class="section-title d-flex align-items-center justify-content-between">
+        Expertise
+        <i class="bi bi-chevron-down" data-toggle-arrow data-target="#expertiseContent"></i>
+      </h2>
       <div class="section-divider"></div>
-      <ul class="skill-list list-unstyled mb-0">
-        <li class="d-flex align-items-center">
-          <span>Photoshop</span>
-          <div class="progress skill-progress"><div class="progress-bar" style="width: 83%"></div></div>
-        </li>
-        <li class="d-flex align-items-center">
-          <span>Illustrator</span>
-          <div class="progress skill-progress"><div class="progress-bar" style="width: 77%"></div></div>
-        </li>
-        <li class="d-flex align-items-center">
-          <span>Indesign</span>
-          <div class="progress skill-progress"><div class="progress-bar" style="width: 83%"></div></div>
-        </li>
-        <li class="d-flex align-items-center">
-          <span>Word</span>
-          <div class="progress skill-progress"><div class="progress-bar" style="width: 77%"></div></div>
-        </li>
-        <li class="d-flex align-items-center">
-          <span>Power point</span>
-          <div class="progress skill-progress"><div class="progress-bar" style="width: 72%"></div></div>
-        </li>
-      </ul>
+      <div id="expertiseContent">
+        <ul class="skill-list list-unstyled mb-0">
+          <li class="d-flex align-items-center">
+            <span>Photoshop</span>
+            <div class="progress skill-progress"><div class="progress-bar" style="width: 83%"></div></div>
+          </li>
+          <li class="d-flex align-items-center">
+            <span>Illustrator</span>
+            <div class="progress skill-progress"><div class="progress-bar" style="width: 77%"></div></div>
+          </li>
+          <li class="d-flex align-items-center">
+            <span>Indesign</span>
+            <div class="progress skill-progress"><div class="progress-bar" style="width: 83%"></div></div>
+          </li>
+          <li class="d-flex align-items-center">
+            <span>Word</span>
+            <div class="progress skill-progress"><div class="progress-bar" style="width: 77%"></div></div>
+          </li>
+          <li class="d-flex align-items-center">
+            <span>Power point</span>
+            <div class="progress skill-progress"><div class="progress-bar" style="width: 72%"></div></div>
+          </li>
+        </ul>
+        <ul id="dynamicSkillsList" class="skill-list list-unstyled mb-0"></ul>
+      </div>
     </section>
-  </div>
 
   <section class="d-flex mt-5">
     <div class="contact-strip me-4">

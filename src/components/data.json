@@ -1,0 +1,8 @@
+{
+  "firstName": "Mathew",
+  "lastName": "Smith",
+  "skills": [
+    { "name": "JavaScript", "level": 85 },
+    { "name": "Git / GitHub", "level": 80 }
+  ]
+}

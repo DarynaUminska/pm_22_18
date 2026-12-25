@@ -9,3 +9,11 @@ body {
   font-family: $font-main;
   font-size: $base-font-size;
 }
+[data-toggle-arrow] {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.is-rotated {
+  transform: rotate(180deg);
+}
